@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Modern Professional Palette -->
+    <color name="primary_brand">#2563EB</color> <!-- Royal Blue -->
+    <color name="primary_variant">#1E40AF</color> <!-- Darker Blue -->
+    <color name="secondary_brand">#10B981</color> <!-- Emerald Green -->
+    <color name="secondary_variant">#059669</color> <!-- Darker Green -->
+
+    <color name="background_light">#F3F4F6</color> <!-- Cool Gray -->
+    <color name="surface_light">#FFFFFF</color>
+    <color name="text_primary_light">#1F2937</color> <!-- Dark Gray -->
+    <color name="text_secondary_light">#6B7280</color> <!-- Medium Gray -->
+
+    <color name="background_dark">#111827</color> <!-- Very Dark Gray -->
+    <color name="surface_dark">#1F2937</color> <!-- Dark Gray -->
+    <color name="text_primary_dark">#F9FAFB</color> <!-- Off White -->
+    <color name="text_secondary_dark">#9CA3AF</color> <!-- Light Gray -->
+
+    <!-- Status Colors -->
+    <color name="error">#EF4444</color>
+    <color name="success">#10B981</color>
+    <color name="warning">#F59E0B</color>
+    <color name="info">#3B82F6</color>
+
+    <!-- Legacy/Compat Colors (mapped to new palette) -->
+    <color name="purple_200">@color/primary_brand</color>
+    <color name="purple_500">@color/primary_brand</color>
+    <color name="purple_700">@color/primary_variant</color>
+    <color name="teal_200">@color/secondary_brand</color>
+    <color name="teal_700">@color/secondary_variant</color>
+
+    <!-- Theme Specific Mappings -->
+    <color name="primary_light">@color/primary_brand</color>
+    <color name="primary_dark_light">@color/primary_variant</color>
+    <color name="accent_light">@color/secondary_brand</color>
+
+    <color name="primary_dark">@color/primary_brand</color>
+    <color name="primary_dark_dark">@color/primary_variant</color>
+    <color name="accent_dark">@color/secondary_brand</color>
+
+    <!-- Custom Theme Colors (Purple/Pink Vibe) -->
+    <color name="primary_custom">#8B5CF6</color>
+    <color name="primary_dark_custom">#7C3AED</color>
+    <color name="accent_custom">#EC4899</color>
+    <color name="background_custom">#FDF2F8</color>
+
+    <!-- General Colors -->
+    <color name="gray_light">#F3F4F6</color>
+    <color name="gray_medium">#9CA3AF</color>
+    <color name="gray_dark">#374151</color>
+    <color name="error_red">@color/error</color>
+    <color name="success_green">@color/success</color>
+    <color name="warning_orange">@color/warning</color>
+</resources>
+
